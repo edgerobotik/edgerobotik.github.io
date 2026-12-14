@@ -212,3 +212,10 @@ section{padding:clamp(64px,9vw,104px) 0}
   .sweep{animation:none}
   .reveal{opacity:1;transform:none;transition:none}
 }
+
+/* Yol haritası lacivert zeminde */
+.bg-navy .lead{color:var(--on-navy)}
+.bg-navy .road li{background:#0F3A5C;color:#fff}
+.bg-navy .road .when{color:var(--teal-light)}
+.bg-navy .road li:last-child{background:var(--teal);color:#04202F}
+.bg-navy .road li:last-child .when{color:#04202F}
